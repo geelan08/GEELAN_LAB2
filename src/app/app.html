@@ -1,101 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Angular Shop</title>
- 
-</head>
+<!-- HEADER -->
+<header>
+  <div class="logo">🍔MY ANGULAR SHOP🍔</div>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-<body>
+<hr />
 
-  <!-- HEADER -->
-  <header>
-    <div class="logo">🍔MY ANGULAR SHOP🍔</div>
-    <nav>
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Products</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-  <hr />
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="content">
+    <h2><span>🍔HELLO FOODIES🍔</span> 👋</h2>
+    <h1>SAVOR EVERY <span>DELICIOUS</span> MOMENT</h1>
+    <p>
+      We're passionate about food and dedicated to your satisfaction!<br />
+      Discover flavors that will delight your palate.
+    </p>
 
-  <!-- HERO SECTION -->
-  <section class="hero">
-    <div class="content">
-      <h2><span>🍔HELLO FOODIES🍔</span> 👋</h2>
-      <h1>SAVOR EVERY <span>DELICIOUS</span> MOMENT</h1>
-      <p>
-        We're passionate about food and dedicated to your satisfaction!<br />
-        Discover flavors that will delight your palate.
-      </p>
-
-      <div class="buttons">
-        <a href="#" class="btn btn-primary">Explore Menu</a>
-        <a href="#" class="btn btn-secondary">Reserve Table</a>
-      </div>
+    <div class="buttons">
+      <a href="#" class="btn btn-primary">Explore Menu</a>
+      <a href="#" class="btn btn-secondary">Reserve Table</a>
     </div>
+  </div>
+</section>
 
-    <div class="profile">
-      
-      <button class="btn delivery">🕧 Free Delivery</button>
-      <button class="btn off">20% OFF</button>
-    </div>
-  </section>
+<!-- PRODUCT SECTION -->
+<section class="products">
+  <h2>Our Products</h2>
+  <app-products></app-products>
+</section>
 
-  <!-- PRODUCT SECTION -->
-  <section class="products">
-    <h2>Our Products</h2>
-
-    <div class="product-card">
-      <h3>Classic Burger</h3>
-      <p>Price: ₱150</p>
-      <button>Add to Cart</button>
-    </div>
-
-    <div class="product-card">
-      <h3>Cheese Fries</h3>
-      <p>Price: ₱99</p>
-      <button>Add to Cart</button>
-    </div>
-
-    <div class="product-card">
-      <h3>Milk Tea</h3>
-      <p>Price: ₱120</p>
-      <button>Add to Cart</button>
-    </div>
-  </section>
-
-  <!-- STATS SECTION -->
-  <section class="stats">
-   
-    <div class="stat-item">
-      <h3>750K+</h3>
-      <p>Happy customers served worldwide</p>
-    </div>
-
-    <div class="stat-item">
-      <h3>5/5</h3>
-      <p>Rated by top food critics</p>
-    </div>
-
-    <div class="stat-item">
-      <h3>150+</h3>
-      <p>Signature dishes created</p>
-    </div>
-
-    <div class="stat-item">
-      <h3>99%</h3>
-      <p>Would recommend to friends</p>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <p>© 2026 My Angular Shop. All rights reserved.</p>
-  </footer>
-
-</body>
-</html>
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Geelan Angular Shop. All rights reserved.</p>
+</footer>
